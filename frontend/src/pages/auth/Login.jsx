@@ -25,6 +25,7 @@ function Login() {
           <p className="text-xs uppercase tracking-[0.35em] text-white/70">University ERP</p>
           <h1 className="mt-2 text-2xl font-bold">One campus. One workspace.</h1>
           <a href="https://github.com/Anshul-sys32" target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-white underline underline-offset-4">Developer · Anshul-sys32 on GitHub</a>
+          <a href="https://support.anshulchauhan405405.workers.dev/" target="_blank" rel="noopener noreferrer" className="mt-2 block text-sm text-white underline underline-offset-4">☕ Buy me a coffee</a>
         </div>
         <div
           onClick={() => handleSelection("faculty")}
